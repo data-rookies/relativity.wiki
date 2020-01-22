@@ -1,6 +1,6 @@
 http://www.pnhp.org/facts/singlepayer_myths_singlepayer_facts.php
 
-**Facts **about National Health Insurance (NHI) You Might Not Know
+**Facts ** about National Health Insurance (NHI) You Might Not Know
 
 The health care delivery system remains private. As opposed to a national health service, where the government employs doctors, in a national health insurance system, the government is billed, but doctors remain in private
 practice.

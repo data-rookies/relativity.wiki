@@ -20,6 +20,9 @@ https://www.commonwealthfund.org/sites/default/files/documents/___media_files_pu
 ## Peter G Peterson foundation (comparisons and more)
 https://www.pgpf.org/blog/2019/07/how-does-the-us-healthcare-system-compare-to-other-countries
 
+## Great counterpoints, but have to verify the sources
+https://medium.com/swlh/a-guide-to-socialized-medicine-in-other-countries-and-a-comparison-to-the-american-healthcare-f9450804c3ed
+
 
 ## Voter Turnout
 https://www.pewresearch.org/fact-tank/2018/05/21/u-s-voter-turnout-trails-most-developed-countries/

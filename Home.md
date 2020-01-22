@@ -14,5 +14,8 @@ https://www.healthsystemtracker.org/archive/?_sft_category=spending
 
 https://www.healthsystemtracker.org/chart-collection/u-s-health-care-resources-compare-countries/?_sf_s=resources#item-u-s-consistently-fewer-doctors-comparably-wealthy-countries
 
+## The Commonwealth fund comparison
+https://www.commonwealthfund.org/sites/default/files/documents/___media_files_publications_chartbook_2017_multinational_comparisons_of_health_systems_data_2017_rtikkanen_pdf.pdf
+
 ## Voter Turnout
 https://www.pewresearch.org/fact-tank/2018/05/21/u-s-voter-turnout-trails-most-developed-countries/
